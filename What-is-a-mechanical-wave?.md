@@ -1,0 +1,2 @@
+A mechanical wave is a disturbance or oscillation that travels through matter (medium), transferring energy from one point to another. Unlike electromagnetic waves which can travel through a vacuum, mechanical waves rely on particles in a medium to transport their energy.
+[https://en.congthucvatly.com/mechanical-waves-are](https://en.congthucvatly.com/mechanical-waves-are)
