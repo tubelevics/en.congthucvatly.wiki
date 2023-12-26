@@ -1,0 +1,2 @@
+There isn’t anything exactly wrong with the “action and reaction” version of this part of force? First, no disrespect to Frank’s Action-Reaction blog – it’s quite excellent. However, when you put the words “action” and “reaction” in a description of forces most people will think about movement. In fact, you might even see something like this in an example of Newton’s Third Law:
+[https://en.congthucvatly.com/newtons-3rd-law](https://en.congthucvatly.com/newtons-3rd-law)
