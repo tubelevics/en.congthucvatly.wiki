@@ -1,0 +1,2 @@
+A photovoltaic (PV) cell is an energy harvesting technology, that converts solar energy into useful electricity through a process called the photovoltaic effect. There are several different types of PV cells which all use semiconductors to interact with incoming photons from the Sun in order to generate an electric current. 
+[https://en.congthucvatly.com/photovoltaic-cells-are-the-power-source-in-it](https://en.congthucvatly.com/photovoltaic-cells-are-the-power-source-in-it)
